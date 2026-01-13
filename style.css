@@ -1,0 +1,43 @@
+input[type="text"] {
+border-color: blue;
+}
+input[type="number"] {
+    border-color: rgb(255, 115, 0);
+}
+
+ul>li {
+    color: rgb(205, 143, 50);
+}
+
+div+p {
+    background-color: blueviolet;
+}
+
+h2:hover {
+    font-size: 40px;
+    color: red;
+    cursor: pointer;
+}
+
+input:focus {
+    background-color: orange;
+    height: 50px;
+    width: 100px;
+}
+
+li:nth-child(2) {
+    color: brown;
+}
+
+#hobby1::before {
+    content: "🎨";
+}
+
+#hobby2::after {
+    content: "😄";
+}
+
+h4::first-letter {
+    font-size: 30px;
+    color: rgb(44, 134, 17);
+}
